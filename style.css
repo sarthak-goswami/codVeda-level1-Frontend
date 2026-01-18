@@ -1,0 +1,86 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html, body {
+height: 100%;
+font-family: 'Poppins', sans-serif;
+background-color: #333;
+color: #f9f9f9;
+}
+.page{
+  width: 100vw;
+  height: 100vh;
+  background-color: #333;
+}
+
+.input{
+  width: 30vw;
+  margin: 10px;
+  height: 10vh;
+  font: 2rem sans-serif;
+  color: #f9f9f9;
+  background: transparent;
+  border: 2px solid #f9f9f9;
+  border-radius: 10px;
+}
+.submit-btn{
+  margin: 10px;
+  background: linear-gradient(to right , rgb(122, 255, 122),green);
+  font: 2rem sans-serif;
+  color:#f9f9f9;
+  border: none;
+  height: 10vh;
+  width: 10vw;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+.container{
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.note-div{
+  margin: 10px ;
+  padding: 20px;
+  background-color: #333;
+  color: #f9f9f9;
+  width: 70vw;
+  height: 20vh;
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+.delete-btn{
+  width: 100px;
+  height: 30px;
+  font-weight: 700;
+  font-size: 1rem;
+  background: transparent;
+  border: 2px solid red;
+  color:red;
+  border-radius: 10px;
+}
+.delete-btn:hover{
+  background: red;
+  color: #333;
+  cursor: pointer;
+}
+
+.edit-btn{
+  font: 1rem ;
+  width: 100px;
+  height: 30px;
+  background: rgb(52, 52, 255);
+  color: #f9f9f9;
+  font-weight: 700;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
