@@ -6,13 +6,13 @@ box-sizing: border-box;
 html, body {
 height: 100%;
 font-family: 'Poppins', sans-serif;
-background-color: #333;
+background-color: #2e2e2e;
 color: #f9f9f9;
 }
 .page{
   width: 100vw;
   height: 100vh;
-  background-color: #333;
+  background-color: #ffffff;
 }
 
 .input{
@@ -20,19 +20,21 @@ color: #f9f9f9;
   margin: 10px;
   height: 10vh;
   font: 2rem sans-serif;
-  color: #f9f9f9;
+  color: #3b3b3b;
   background: transparent;
-  border: 2px solid #f9f9f9;
+  border: 2px solid #343434;
   border-radius: 10px;
 }
 .submit-btn{
   margin: 10px;
-  background: linear-gradient(to right , rgb(122, 255, 122),green);
   font: 2rem sans-serif;
-  color:#f9f9f9;
-  border: none;
+  background-color: #4daf5d;
+  box-shadow: #999999 10px 10px 15px;
+  color:#ffffff;
+  border: white 2px solid;
   height: 10vh;
-  width: 10vw;
+  width: fit-content;
+  padding: 0 10px;
   border-radius: 20px;
   cursor: pointer;
 }
@@ -49,27 +51,30 @@ color: #f9f9f9;
 .note-div{
   margin: 10px ;
   padding: 20px;
-  background-color: #333;
+  background-color: #0066ff;
   color: #f9f9f9;
   width: 70vw;
-  height: 20vh;
+  height: fit-content;
   border: 2px solid white;
+  box-shadow: white 0px 0px 5px,inset white 0 0 5px, rgb(176, 176, 176) 10px 10px 10px;
   border-radius: 20px;
 }
 
 .delete-btn{
+  margin: 5px;
   width: 100px;
   height: 30px;
   font-weight: 700;
   font-size: 1rem;
-  background: transparent;
-  border: 2px solid red;
-  color:red;
+  background: red;
+  border: none;
+  color:white;
+  /* box-shadow: rgb(255, 117, 117) 0 0 5px,inset red 0 0 5px; */
   border-radius: 10px;
 }
 .delete-btn:hover{
-  background: red;
-  color: #333;
+  background: rgb(255, 0, 0);
+  color: #fdfdfd;
   cursor: pointer;
 }
 
@@ -77,10 +82,12 @@ color: #f9f9f9;
   font: 1rem ;
   width: 100px;
   height: 30px;
-  background: rgb(52, 52, 255);
+  background: rgb(0, 0, 129);
   color: #f9f9f9;
   font-weight: 700;
   border-radius: 10px;
   border: none;
   cursor: pointer;
 }
+
+
